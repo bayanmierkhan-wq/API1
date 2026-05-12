@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            background-color: bisque;
+            color: sienna;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 15px; 
+            width: 400px;
+            min-height: 200px; 
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgb(208, 208, 208);
+            transition: 0.3s ease;
+        }
+
+        .container h1 {
+            margin: 0; 
+        }
+
+        button {
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            background-color: sienna;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(0.95);
+            background-color: #8b4513;
+        }
+
+        input {
+            border: 1px solid #ccc;
+            padding: 8px;
+            border-radius: 4px;
+            width: 80%;
+        }
+
+        img {
+            margin-top: 10px;
+            max-width: 100%; 
+            height: auto;
+            border-radius: 8px;
+            display: none; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cat API</h1>
+        <input type="number" id="cat" placeholder="HTTP Status Code (e.g. 200, 404)...">
+        <button onclick="showCat()">Click</button>
+        <img id="catimg" src="" alt="Cat">
+    </div>
+
+    <script>
+        function showCat() {
+            const code = document.getElementById('cat').value;
+            const img = document.getElementById('catimg');
+            
+            if(code) {
+                img.src = `https://http.cat/${101}`;
+                img.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>
